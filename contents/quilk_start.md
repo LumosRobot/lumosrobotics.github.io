@@ -94,7 +94,7 @@ cd ~/workspace/lumos_ws/st_rl
 pip install -e .
 
 # refmotion_manager
-cd ~/workspace/lumos_ws/st_gym/third_party/refmotion_manager
+cd ~/workspace/lumos_ws/st_gym/third_party
 pip install -e .
 ```
 
