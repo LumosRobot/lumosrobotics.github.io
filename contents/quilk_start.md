@@ -32,7 +32,7 @@ Clone additional repositories:
 cd ~/workspace/lumos_ws
 git clone https://github.com/LumosRobot/st_gym.git
 git clone https://github.com/LumosRobot/st_rl.git
-git clone https://github.com/LumosRobot/robot_models.git
+git clone https://github.com/LumosRobot/lumos_assets.git
 git clone https://github.com/LumosRobot/humanoid_demo_retarget.git
 
 cd st_gym/third_party
@@ -47,7 +47,7 @@ workspace
 └── lumos_ws
     ├── humanoid_demo_retarget
     ├── installation
-    ├── robot_models
+    ├── lumos_models
     ├── st_gym
     │   ├── exts/legged_robots
     │   └── third_party/refmotion_manager
@@ -129,8 +129,8 @@ pip install -e .
  
 ``` bash
 python ~/workspace/IsaacLab/scripts/tools/convert_urdf.py \
-  ~/workspace/lumos_ws/robot_models/lus2/urdf/lus2_joint21.urdf \
-  ~/workspace/lumos_ws/robot_models/lus2/usd/lus2_joint21.usd \
+  ~/workspace/lumos_ws/lumos_assets/lus2/urdf/lus2_joint21.urdf \
+  ~/workspace/lumos_ws/lumos_assets/lus2/usd/lus2_joint21.usd \
   --merge-joints --joint-stiffness 10000 --joint-damping 0.0 --rendering_mode quality
 ```
 
